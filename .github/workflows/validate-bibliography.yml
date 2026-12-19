@@ -2,6 +2,8 @@ name: Validate research data
 
 on:
   push:
+    branches: [main]
+    tags: ['**']
     paths:
       - 'bibliography/**'
       - 'data/**'
